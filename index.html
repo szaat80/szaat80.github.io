@@ -6,101 +6,214 @@
 <title>Vigyori80 — PS4 játék-magyarítások</title>
 <meta name="description" content="Ingyenes rajongói PS4 magyarítások: Mafia III és Sniper Elite 5. Készítette: Vigyori80.">
 <style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#111418;color:#e8eaed;line-height:1.6}
-main{max-width:900px;margin:0 auto;padding:24px 16px 64px}
-h1{font-size:2rem;margin:.2em 0} h2{margin-top:2em;border-bottom:2px solid #2b3138;padding-bottom:.3em}
-.card{background:#1a1f26;border:1px solid #2b3138;border-radius:14px;padding:20px;margin:20px 0}
-.btn{display:inline-block;background:#c62828;color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:700;margin:6px 6px 6px 0}
-.btn.kofi{background:#29abe0}.btn.vote{background:#2e7d32;padding:8px 16px;font-weight:600}
-img{max-width:100%;border-radius:10px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
-.gallery figure{margin:0}.gallery figcaption{font-size:.9em;color:#aab2bd;text-align:center}
-.cover{max-width:340px;display:block;margin:0 auto}
-code{background:#0b0e12;padding:2px 6px;border-radius:6px}
-.note{color:#aab2bd;font-size:.95em}
-footer{margin-top:3em;color:#aab2bd;font-size:.9em;text-align:center}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#07090d;color:#f3f5f7;line-height:1.6}
+a{text-decoration:none}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;flex-wrap:wrap;gap:10px}
+.logo{font-size:25px;font-weight:900;letter-spacing:.02em}
+.logo span{color:#e53935}
+.flag{display:inline-flex;width:34px;height:23px;border-radius:5px;overflow:hidden;vertical-align:-4px;margin-right:10px;box-shadow:0 0 0 1px #ffffff33}
+.flag i{flex:1}
+.flag i:nth-child(1){background:#cd2a3e}
+.flag i:nth-child(2){background:#fff}
+.flag i:nth-child(3){background:#436f4d}
+.links{color:#c8d0da;font-weight:650}
+.links a{color:inherit;margin-left:26px}
+.hero{position:relative;overflow:hidden;border:1px solid #ffffff1f;border-radius:28px;padding:58px;background:linear-gradient(90deg,#080b10f2 0%,#080b10cc 52%,#080b1040),url('kepek/jatekmenet.jpg') center/cover;box-shadow:0 28px 80px #0009}
+.eyebrow{color:#ffca28;font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+h1{font-size:64px;line-height:.98;margin:16px 0 20px;max-width:680px}
+h1 em{color:#e53935;font-style:normal}
+.hero p{font-size:20px;line-height:1.55;color:#d7dee8;max-width:650px}
+.btn{display:inline-block;padding:15px 24px;border-radius:13px;font-weight:850;margin:12px 10px 0 0}
+.red{background:#d92323;color:#fff;box-shadow:0 12px 30px #d9232355}
+.kofi{background:#29abe0;color:#fff}
+.stats{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.stat{background:#0d1219cc;border:1px solid #ffffff1c;border-radius:16px;padding:15px 19px}
+.stat b{font-size:24px;display:block}
+.stat span{color:#aeb9c6;font-size:13px}
+h2{font-size:36px;margin:52px 0 20px}
+.about{background:#101722;border:1px solid #ffffff1c;border-radius:24px;padding:30px;margin-top:34px}
+.about p{color:#c4ceda;margin:0 0 14px}
+.about .facts{font-weight:700;color:#dbe3ec}
+.note{color:#93a2b3;font-size:.95em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{overflow:hidden;background:linear-gradient(180deg,#151b24,#0d1219);border:1px solid #ffffff1c;border-radius:24px;box-shadow:0 20px 55px #0008}
+.card .img{height:330px;position:relative}
+.card .img img{width:100%;height:100%;object-fit:cover;display:block}
+.card .img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#0d1219)}
+.hu{position:absolute;z-index:2;top:18px;right:18px;background:#d92323;color:#fff;font-weight:950;padding:8px 13px;border-radius:999px;box-shadow:0 8px 24px #0008}
+.version{position:absolute;z-index:2;left:20px;bottom:16px;background:#000a;border:1px solid #fff3;padding:7px 11px;border-radius:999px;font-weight:800;color:#fff}
+.body{padding:8px 26px 28px}
+.body h3{font-size:31px;margin:8px 0}
+.body h4{font-size:19px;margin:22px 0 8px;color:#ffca28}
+.body p{color:#c4ceda}
+.body ul,.body ol{color:#c4ceda;padding-left:22px}
+.body li{margin:6px 0}
+.tags span{display:inline-block;background:#ffffff10;border:1px solid #ffffff1c;border-radius:999px;padding:7px 11px;margin:3px;color:#dbe3ec;font-size:14px}
+code{background:#0b0e12;padding:2px 7px;border-radius:6px;color:#ffca28;word-break:break-all}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:18px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:110px;object-fit:cover;border-radius:12px;display:block;border:1px solid #ffffff1c}
+.gallery figcaption{font-size:.85em;color:#93a2b3;text-align:center;margin-top:6px}
+.wish{margin:34px 0;background:#101722;border:1px solid #ffffff1c;border-radius:24px;padding:30px}
+.wish h2{margin-top:0}
+.wish p{color:#c4ceda}
+.vote{display:inline-block;background:#1d2a3a;color:#fff;border:1px solid #ffffff25;border-radius:999px;padding:12px 18px;font-weight:750;margin:5px}
+.vote:hover{background:#2e7d32}
+.links-box{background:#101722;border:1px solid #ffffff1c;border-radius:24px;padding:30px;margin-bottom:20px}
+.links-box ul{color:#c4ceda;padding-left:22px}
+.links-box a{color:#29abe0}
+footer{color:#93a2b3;text-align:center;padding:30px 10px 44px;font-size:.95em}
+footer img{vertical-align:middle}
+@media(max-width:800px){
+  .wrap{padding:0 16px}
+  .grid{grid-template-columns:1fr}
+  h1{font-size:42px}
+  h2{font-size:29px}
+  .hero{padding:34px 24px}
+  .hero p{font-size:17px}
+  .links{display:none}
+  .card .img{height:240px}
+  .body{padding:8px 20px 24px}
+  .body h3{font-size:26px}
+  .about,.wish,.links-box{padding:22px}
+  .btn{display:block;text-align:center;margin-right:0}
+  .vote{display:block;text-align:center}
+}
 </style>
 </head>
 <body>
-<main>
-<h1>🇭🇺 Vigyori80 — PS4 játék-magyarítások</h1>
-<p>Civilben teherautó-sofőr vagyok, mixerrel hordom a betont. Szabadidőmben fával barkácsolok, motorozom, és játékokat magyarítok — pedig angolul sem beszélek rendesen. A fordításokat mesterséges intelligencia segítségével készítem, a csomagokat lépésről lépésre, képernyőképekkel ellenőrizve rakom össze. Szabály nálam: bizonyítatlan csomag nem megy fel sehova — előbb nálam működjön, utána mehet másokhoz.</p>
-<p>🚛 Mixeres sofőr · 🪵 Fa barkácsolás · 🏍️ 1997-es Honda CBR 900RR · 🎮 PS4, GoldHEN</p>
-<p><a class="btn kofi" href="https://ko-fi.com/N0L42DFFL4">☕ Támogatás Ko-fi-n</a></p>
-<p class="note">A magyarítások ingyenesek, pénzért nem árulom őket. Ha tetszik a munkám, egy kávéval támogathatod a következő magyarítást. Köszönöm!</p>
+<div class="wrap">
 
-<h2>Mafia III: Definitive Edition — magyarítás v1.0</h2>
-<div class="card">
-<p><strong>Kész — fent a GitHubon, DLC-kkel is működik.</strong></p>
-<p>Teljes magyar szöveg PS4-re, frissítőcsomag (patch PKG) formájában: gyári játékikon, gyári háttérképek, gyári háttérzene, magyar frissítési napló. A DLC-k szövegei is magyarok, élesben tesztelve.</p>
-<ul>
-<li>PS4 GoldHEN-nel, Mafia III: Definitive Edition (CUSA03617), 1.12-es verzió</li>
-<li>Telepítés: PKG a PS4 <code>/data/pkg</code> mappájába vagy USB gyökerébe, majd Beállítások → Debug Settings → Game → Package Installer</li>
-<li>A mentéseidet nem érinti</li>
-</ul>
-<p><a class="btn" href="https://github.com/szaat80/mafia3-magyaritas-ps4">Letöltés a GitHubról →</a></p>
-<div class="gallery">
-<figure><img src="kepek/fomenu.jpg" alt="Mafia III magyar főmenü"><figcaption>Magyar főmenü</figcaption></figure>
-<figure><img src="kepek/terkep.jpg" alt="Mafia III magyar térkép"><figcaption>Magyar térkép</figcaption></figure>
-<figure><img src="kepek/halallista.jpg" alt="Mafia III magyar halállista"><figcaption>Halállista magyarul</figcaption></figure>
-<figure><img src="kepek/jatekmenet.jpg" alt="Mafia III játékmenet magyar felirattal"><figcaption>Játékmenet magyar felirattal</figcaption></figure>
-<figure><img src="kepek/beallitasok.jpg" alt="Mafia III magyar beállítások"><figcaption>Beállítások magyarul</figcaption></figure>
-<figure><img src="kepek/kontroller.jpg" alt="Mafia III magyar irányítás"><figcaption>Irányítás magyarul</figcaption></figure>
-</div>
-</div>
+<nav>
+  <div class="logo"><span class="flag"><i></i><i></i><i></i></span>Vigyori<span>80</span></div>
+  <div class="links">
+    <a href="#bemutatkozas">Bemutatkozás</a>
+    <a href="#magyaritasok">Magyarítások</a>
+    <a href="#kivansag">Kívánságlista</a>
+    <a href="https://ko-fi.com/N0L42DFFL4">Ko-fi</a>
+  </div>
+</nav>
 
-<h2>Sniper Elite 5 — magyarítás v1.0</h2>
-<div class="card">
-<img class="cover" src="kepek/sniper-borito.jpg" alt="Sniper Elite 5 magyarítás borító">
-<p><strong>Kész — a menü, a célkitűzések és a feliratok magyarul, a hang angol marad.</strong> A DLC-küldetések szövegei is benne vannak.</p>
-<h3>Hogyan működik?</h3>
-<p>Ez a csomag nem frissítőcsomag, hanem a GoldHEN <strong>AFR pluginja</strong> tölti be a magyar szövegfájlokat futás közben. A játék fájljaihoz nem nyúl, a mentésedet nem érinti, eltávolítani egy mappa törlésével lehet. A csomag csak a magyar szövegfájlokat tartalmazza (2,6 MB), a játékot nem.</p>
-<h3>Amire szükséged lesz</h3>
-<ul>
-<li>PS4 GoldHEN-nel</li>
-<li>Sniper Elite 5 (CUSA16164), 1.28 frissítéssel</li>
-<li>GoldHEN AFR plugin (<code>afr.prx</code>)</li>
-</ul>
-<h3>Telepítés röviden</h3>
-<ol>
-<li>A játék legyen teljesen bezárva.</li>
-<li>A <code>/data/GoldHEN/plugins.ini</code> fájlban legyen benne:<br><code>[CUSA16164]</code><br><code>/data/GoldHEN/plugins/afr.prx</code></li>
-<li>GoldHEN menü → Plugin Settings → <strong>Enable Plugins Loader</strong> bekapcsolva.</li>
-<li>Másold a csomag <code>AFR/CUSA16164</code> mappáját FTP-vel (pl. FileZilla) a PS4 <code>/data/GoldHEN/AFR</code> mappájába.</li>
-<li>Indítsd a játékot — magyarul indul.</li>
-</ol>
-<p>Eltávolítás: töröld vagy nevezd át a <code>/data/GoldHEN/AFR/CUSA16164</code> mappát.</p>
-<p><a class="btn" href="https://github.com/szaat80/sniper-elite5-magyaritas-ps4">Letöltés a GitHubról →</a></p>
-<p class="note">A letöltési oldal a GitHubon készül (sniper-elite5-magyaritas-ps4), a csomag neve: Sniper-Elite-5-magyaritas-PS4-v1.0.zip.</p>
-<div class="gallery">
-<figure><img src="kepek/sniper-inditas.jpg" alt="Sniper Elite 5 magyar indítóképernyő"><figcaption>Magyar indítóképernyő</figcaption></figure>
-<figure><img src="kepek/sniper-ikon.jpg" alt="Sniper Elite 5 magyarítás ikon a PS4 főképernyőjén"><figcaption>MAGYARÍTÁS ikon a főképernyőn</figcaption></figure>
-</div>
-</div>
+<section class="hero">
+  <div class="eyebrow">Ingyenes rajongói fordítások · PS4 · GoldHEN</div>
+  <h1>Játssz magyarul. <em>Bizonyított csomagokkal.</em></h1>
+  <p>PS4 játék-magyarítások Vigyori80-tól. Előbb nálam működik élesben, utána kerül ki másokhoz — telepítési leírással, képekkel és őszinte jelöléssel.</p>
+  <a class="btn red" href="#magyaritasok">Magyarítások letöltése</a>
+  <a class="btn kofi" href="https://ko-fi.com/N0L42DFFL4">☕ Támogatás Ko-fi-n</a>
+  <div class="stats">
+    <div class="stat"><b>2</b><span>kész magyarítás</span></div>
+    <div class="stat"><b>v1.0</b><span>mindkettő élesben tesztelve</span></div>
+    <div class="stat"><b>0 Ft</b><span>a fordítás ingyenes</span></div>
+  </div>
+</section>
 
-<h2>Kívánságlista — mi legyen a következő?</h2>
-<p>Szavazz, melyik játék magyarítását szeretnéd legközelebb! A gombra kattintva GitHub-üzenet nyílik — csak küldd el, a szavazatokat ott számolom.</p>
-<p>
-<a class="btn vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Elden+Ring">Elden Ring</a>
-<a class="btn vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Sniper+Elite+4">Sniper Elite 4</a>
-<a class="btn vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Mafia%3A+Definitive+Edition">Mafia: Definitive Edition</a>
-<a class="btn vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Hogwarts+Legacy">Hogwarts Legacy</a>
-<a class="btn vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Far+Cry+6">Far Cry 6</a>
-</p>
-<p class="note">A szavazáshoz GitHub-fiók kell. A kívánság nem ígéret: csak azt tudom megcsinálni, ami technikailag megoldható és élesben bizonyítható.</p>
+<section class="about" id="bemutatkozas">
+  <h2 style="margin-top:0">Bemutatkozás</h2>
+  <p>Civilben teherautó-sofőr vagyok, mixerrel hordom a betont. Szabadidőmben fával barkácsolok, motorozom, és játékokat magyarítok — pedig angolul sem beszélek rendesen. A fordításokat mesterséges intelligencia segítségével készítem, a csomagokat lépésről lépésre, képernyőképekkel ellenőrizve rakom össze. Szabály nálam: bizonyítatlan csomag nem megy fel sehova — előbb nálam működjön, utána mehet másokhoz.</p>
+  <p class="facts">🚛 Mixeres sofőr · 🪵 Fa barkácsolás · 🏍️ 1997-es Honda CBR 900RR · 🎮 PS4, GoldHEN</p>
+  <p class="note">A magyarítások ingyenesek, pénzért nem árulom őket. Ha tetszik a munkám, egy kávéval támogathatod a következő magyarítást. Köszönöm!</p>
+  <a class="btn kofi" href="https://ko-fi.com/N0L42DFFL4">☕ Támogatás Ko-fi-n</a>
+</section>
 
-<h2>Hol találod meg?</h2>
-<ul>
-<li>Mafia III magyarítás: <a href="https://github.com/szaat80/mafia3-magyaritas-ps4">github.com/szaat80/mafia3-magyaritas-ps4</a></li>
-<li>Sniper Elite 5 magyarítás: <a href="https://github.com/szaat80/sniper-elite5-magyaritas-ps4">github.com/szaat80/sniper-elite5-magyaritas-ps4</a> (készül)</li>
-<li>Támogatás: <a href="https://ko-fi.com/N0L42DFFL4">ko-fi.com/N0L42DFFL4</a></li>
-</ul>
-<p>Elképzelhető, hogy a magyarítások a Magyarítások.hu oldalon is megjelennek <strong>Vigyori80</strong> néven, ha az adminok engedélyezik — őszinte e-mailt küldtem nekik, válasz még nincs.</p>
+<h2 id="magyaritasok">Kész magyarítások</h2>
+<section class="grid">
+
+<article class="card">
+  <div class="img">
+    <img src="kepek/fomenu.jpg" alt="Mafia III magyar főmenü">
+    <span class="hu">HU</span>
+    <span class="version">v1.0 · Patch PKG</span>
+  </div>
+  <div class="body">
+    <h3>Mafia III: Definitive Edition</h3>
+    <p><strong>Kész — fent a GitHubon, DLC-kkel is működik.</strong></p>
+    <p>Teljes magyar szöveg PS4-re, frissítőcsomag (patch PKG) formájában: gyári játékikon, gyári háttérképek, gyári háttérzene, magyar frissítési napló. A DLC-k szövegei is magyarok, élesben tesztelve.</p>
+    <div class="tags"><span>CUSA03617</span><span>1.12</span><span>DLC-k magyarul</span></div>
+    <h4>Telepítés</h4>
+    <ul>
+      <li>PS4 GoldHEN-nel, Mafia III: Definitive Edition (CUSA03617), 1.12-es verzió</li>
+      <li>PKG a PS4 <code>/data/pkg</code> mappájába vagy USB gyökerébe, majd Beállítások → Debug Settings → Game → Package Installer</li>
+      <li>A mentéseidet nem érinti</li>
+    </ul>
+    <a class="btn red" href="https://github.com/szaat80/mafia3-magyaritas-ps4">⬇ Letöltés GitHubról</a>
+    <div class="gallery">
+      <figure><img src="kepek/fomenu.jpg" alt="Mafia III magyar főmenü"><figcaption>Magyar főmenü</figcaption></figure>
+      <figure><img src="kepek/terkep.jpg" alt="Mafia III magyar térkép"><figcaption>Magyar térkép</figcaption></figure>
+      <figure><img src="kepek/halallista.jpg" alt="Mafia III magyar halállista"><figcaption>Halállista magyarul</figcaption></figure>
+      <figure><img src="kepek/jatekmenet.jpg" alt="Mafia III játékmenet magyar felirattal"><figcaption>Játékmenet magyar felirattal</figcaption></figure>
+      <figure><img src="kepek/beallitasok.jpg" alt="Mafia III magyar beállítások"><figcaption>Beállítások magyarul</figcaption></figure>
+      <figure><img src="kepek/kontroller.jpg" alt="Mafia III magyar irányítás"><figcaption>Irányítás magyarul</figcaption></figure>
+    </div>
+  </div>
+</article>
+
+<article class="card">
+  <div class="img">
+    <img src="kepek/sniper-borito.jpg" alt="Sniper Elite 5 magyarítás borító">
+    <span class="hu">HU</span>
+    <span class="version">v1.0 · GoldHEN AFR</span>
+  </div>
+  <div class="body">
+    <h3>Sniper Elite 5</h3>
+    <p><strong>Kész — a menü, a célkitűzések és a feliratok magyarul, a hang angol marad.</strong> A DLC-küldetések szövegei is benne vannak.</p>
+    <div class="tags"><span>CUSA16164</span><span>1.28 frissítés</span><span>AFR plugin</span><span>2,6 MB</span></div>
+    <h4>Hogyan működik?</h4>
+    <p>Ez a csomag nem frissítőcsomag, hanem a GoldHEN <strong>AFR pluginja</strong> tölti be a magyar szövegfájlokat futás közben. A játék fájljaihoz nem nyúl, a mentésedet nem érinti, eltávolítani egy mappa törlésével lehet. A csomag csak a magyar szövegfájlokat tartalmazza (2,6 MB), a játékot nem.</p>
+    <h4>Amire szükséged lesz</h4>
+    <ul>
+      <li>PS4 GoldHEN-nel</li>
+      <li>Sniper Elite 5 (CUSA16164), 1.28 frissítéssel</li>
+      <li>GoldHEN AFR plugin (<code>afr.prx</code>)</li>
+    </ul>
+    <h4>Telepítés röviden</h4>
+    <ol>
+      <li>A játék legyen teljesen bezárva.</li>
+      <li>A <code>/data/GoldHEN/plugins.ini</code> fájlban legyen benne:<br><code>[CUSA16164]</code><br><code>/data/GoldHEN/plugins/afr.prx</code></li>
+      <li>GoldHEN menü → Plugin Settings → <strong>Enable Plugins Loader</strong> bekapcsolva.</li>
+      <li>Másold a csomag <code>AFR/CUSA16164</code> mappáját FTP-vel (pl. FileZilla) a PS4 <code>/data/GoldHEN/AFR</code> mappájába.</li>
+      <li>Indítsd a játékot — magyarul indul.</li>
+    </ol>
+    <p>Eltávolítás: töröld vagy nevezd át a <code>/data/GoldHEN/AFR/CUSA16164</code> mappát.</p>
+    <a class="btn red" href="https://github.com/szaat80/sniper-elite5-magyaritas-ps4">⬇ Letöltés GitHubról</a>
+    <p class="note">A letöltési oldal a GitHubon készül (sniper-elite5-magyaritas-ps4), a csomag neve: Sniper-Elite-5-magyaritas-PS4-v1.0.zip.</p>
+    <div class="gallery">
+      <figure><img src="kepek/sniper-inditas.jpg" alt="Sniper Elite 5 magyar indítóképernyő"><figcaption>Magyar indítóképernyő</figcaption></figure>
+      <figure><img src="kepek/sniper-ikon.jpg" alt="Sniper Elite 5 magyarítás ikon a PS4 főképernyőjén"><figcaption>MAGYARÍTÁS ikon a főképernyőn</figcaption></figure>
+      <figure><img src="kepek/sniper-borito.jpg" alt="Sniper Elite 5 magyarítás borító"><figcaption>Borító</figcaption></figure>
+    </div>
+  </div>
+</article>
+
+</section>
+
+<section class="wish" id="kivansag">
+  <h2>Kívánságlista — mi legyen a következő?</h2>
+  <p>Szavazz, melyik játék magyarítását szeretnéd legközelebb! A gombra kattintva GitHub-üzenet nyílik — csak küldd el, a szavazatokat ott számolom.</p>
+  <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Elden+Ring">Elden Ring</a>
+  <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Sniper+Elite+4">Sniper Elite 4</a>
+  <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Mafia%3A+Definitive+Edition">Mafia: Definitive Edition</a>
+  <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Hogwarts+Legacy">Hogwarts Legacy</a>
+  <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Far+Cry+6">Far Cry 6</a>
+  <p class="note">A szavazáshoz GitHub-fiók kell. A kívánság nem ígéret: csak azt tudom megcsinálni, ami technikailag megoldható és élesben bizonyítható.</p>
+</section>
+
+<section class="links-box">
+  <h2 style="margin-top:0">Hol találod meg?</h2>
+  <ul>
+    <li>Mafia III magyarítás: <a href="https://github.com/szaat80/mafia3-magyaritas-ps4">github.com/szaat80/mafia3-magyaritas-ps4</a></li>
+    <li>Sniper Elite 5 magyarítás: <a href="https://github.com/szaat80/sniper-elite5-magyaritas-ps4">github.com/szaat80/sniper-elite5-magyaritas-ps4</a> (készül)</li>
+    <li>Támogatás: <a href="https://ko-fi.com/N0L42DFFL4">ko-fi.com/N0L42DFFL4</a></li>
+  </ul>
+  <p style="color:#c4ceda">Elképzelhető, hogy a magyarítások a Magyarítások.hu oldalon is megjelennek <strong>Vigyori80</strong> néven, ha az adminok engedélyezik — őszinte e-mailt küldtem nekik, válasz még nincs.</p>
+</section>
 
 <footer>
-<p>Vigyori80 · Ingyenes rajongói fordítások, MI-segítséggel készültek. A játékok és eredeti szövegek a kiadók tulajdonát képezik.</p>
-<p>Oldalnézettség: <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fszaat80.github.io&count_bg=%23C62828&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=Latogatok&edge_flat=false" alt="Látogatók száma"></p>
+  <p>Vigyori80 · Ingyenes rajongói fordítások, MI-segítséggel készültek. A játékok és eredeti szövegek a kiadók tulajdonát képezik.</p>
+  <p>Oldalnézettség: <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fszaat80.github.io&count_bg=%23C62828&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=Latogatok&edge_flat=false" alt="Látogatók száma"></p>
 </footer>
-</main>
+
+</div>
 </body>
 </html>
