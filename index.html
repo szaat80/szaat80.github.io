@@ -8,12 +8,12 @@
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#07090d;color:#f3f5f7;line-height:1.6}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#f6f9fc;line-height:1.6;background:radial-gradient(900px 480px at 92% -4%,#ff8a3d40,transparent 62%),radial-gradient(820px 520px at -6% 22%,#29abe03d,transparent 62%),radial-gradient(760px 520px at 104% 58%,#e5393533,transparent 64%),radial-gradient(700px 460px at 0% 96%,#ffca2830,transparent 62%),linear-gradient(180deg,#0a0f24 0%,#152448 26%,#1d3a63 52%,#27567d 78%,#32708c 100%);background-attachment:fixed}
 a{text-decoration:none;color:inherit}
 .wrap{max-width:1180px;margin:auto;padding:0 28px}
 
 /* ===== Felső menüsáv ===== */
-header{position:sticky;top:0;z-index:50;background:#0a0e14f2;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff1f}
+header{position:sticky;top:0;z-index:50;background:linear-gradient(90deg,#101a3df2,#1b2f5cf2 55%,#173f5ef2);backdrop-filter:blur(10px);border-bottom:1px solid #ffffff2e}
 .navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
 .logo{font-size:24px;font-weight:900;letter-spacing:.02em;white-space:nowrap}
 .logo b{color:#e53935}
@@ -25,8 +25,8 @@ header{position:sticky;top:0;z-index:50;background:#0a0e14f2;backdrop-filter:blu
 nav.menu{display:flex;gap:6px;flex-wrap:wrap}
 nav.menu a{padding:9px 16px;border-radius:999px;font-weight:700;color:#c8d0da;border:1px solid transparent}
 nav.menu a:hover{background:#ffffff12;color:#fff}
-nav.menu a.aktiv{background:#d92323;color:#fff}
-nav.menu a.tamogatas{background:#29abe0;color:#fff}
+nav.menu a.aktiv{background:linear-gradient(135deg,#e53935,#ff7043);color:#fff;box-shadow:0 8px 22px #e5393555}
+nav.menu a.tamogatas{background:linear-gradient(135deg,#29abe0,#26c6da);color:#fff}
 .hamburger{display:none;background:none;border:1px solid #ffffff33;border-radius:10px;color:#fff;font-size:22px;padding:6px 14px;cursor:pointer}
 
 /* ===== Általános ===== */
@@ -35,70 +35,73 @@ section{padding:56px 0 8px}
 h1{font-size:60px;line-height:1.0;margin:16px 0 20px;max-width:700px}
 h1 em{color:#e53935;font-style:normal}
 h2{font-size:38px;margin:0 0 8px}
-.lead{color:#c4ceda;font-size:18px;max-width:760px;margin:0 0 28px}
+.lead{color:#e2edf7;font-size:18px;max-width:760px;margin:0 0 28px}
 .btn{display:inline-block;padding:15px 24px;border-radius:13px;font-weight:850;margin:10px 10px 0 0;border:0;cursor:pointer}
-.red{background:#d92323;color:#fff;box-shadow:0 12px 30px #d9232355}
-.kofi{background:#29abe0;color:#fff}
-.ghost{background:#1d2a3a;color:#fff;border:1px solid #ffffff25}
-.note{color:#93a2b3;font-size:.95em}
+.red{background:linear-gradient(135deg,#e53935,#ff7043);color:#fff;box-shadow:0 12px 30px #e5393555}
+.kofi{background:linear-gradient(135deg,#29abe0,#26c6da);color:#fff}
+.ghost{background:#274b73;color:#fff;border:1px solid #ffffff25}
+.note{color:#c3d4e4;font-size:.95em}
 code{background:#0b0e12;padding:2px 7px;border-radius:6px;color:#ffca28;word-break:break-all}
 
 /* ===== Főoldal ===== */
-.hero{position:relative;overflow:hidden;border:1px solid #ffffff1f;border-radius:28px;padding:58px;margin-top:36px;background:linear-gradient(90deg,#080b10f2 0%,#080b10cc 52%,#080b1040),url('kepek/jatekmenet.jpg') center/cover;box-shadow:0 28px 80px #0009}
-.hero p{font-size:20px;line-height:1.55;color:#d7dee8;max-width:650px}
+.hero{position:relative;overflow:hidden;border:1px solid #ffffff33;border-radius:28px;padding:58px;margin-top:36px;background:radial-gradient(720px 400px at 90% -12%,#ff8a3d59,transparent 62%),radial-gradient(640px 380px at -4% 112%,#29abe04d,transparent 60%),radial-gradient(520px 320px at 55% 118%,#ffca2833,transparent 62%),linear-gradient(180deg,#1a2c58 0%,#21457c 55%,#2c6a94 100%);box-shadow:0 28px 80px #06101f88}
+.hero p{font-size:20px;line-height:1.55;color:#eef5fb;max-width:650px}
 .stats{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
-.stat{background:#0d1219cc;border:1px solid #ffffff1c;border-radius:16px;padding:15px 19px}
+.stat{background:#10203fb8;border:1px solid #ffffff38;border-radius:16px;padding:15px 19px}
+.stat:nth-child(1){border-top:3px solid #ff7043}
+.stat:nth-child(2){border-top:3px solid #ffca28}
+.stat:nth-child(3){border-top:3px solid #26c6da}
 .stat b{font-size:24px;display:block}
-.stat span{color:#aeb9c6;font-size:13px}
-.about{background:#101722;border:1px solid #ffffff1c;border-radius:24px;padding:30px;margin-top:34px}
-.about p{color:#c4ceda;margin:0 0 14px}
-.about .facts{font-weight:700;color:#dbe3ec}
+.stat span{color:#cfdeed;font-size:13px}
+.about{background:linear-gradient(180deg,#1d3a63e8,#27567de8);border:1px solid #ffffff2e;border-radius:24px;padding:30px;margin-top:34px;box-shadow:0 20px 55px #06101f66}
+.about p{color:#e4eef7;margin:0 0 14px}
 
 /* ===== Kártyák ===== */
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.card{overflow:hidden;background:linear-gradient(180deg,#151b24,#0d1219);border:1px solid #ffffff1c;border-radius:24px;box-shadow:0 20px 55px #0008}
+.card{overflow:hidden;background:linear-gradient(180deg,#22345e,#1a2f52);border:1px solid #ffffff2e;border-radius:24px;box-shadow:0 20px 55px #06101f80}
+.grid .card:nth-child(2){background:linear-gradient(180deg,#173f5e,#1e5a74)}
 .card .img{height:300px;position:relative}
 .card .img img{width:100%;height:100%;object-fit:cover;display:block}
-.card .img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#0d1219)}
+.card .img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#1a2f52)}
 .hu{position:absolute;z-index:2;top:18px;right:18px;background:#d92323;color:#fff;font-weight:950;padding:8px 13px;border-radius:999px;box-shadow:0 8px 24px #0008}
 .version{position:absolute;z-index:2;left:20px;bottom:16px;background:#000a;border:1px solid #fff3;padding:7px 11px;border-radius:999px;font-weight:800;color:#fff}
 .body{padding:8px 26px 28px}
 .body h3{font-size:30px;margin:8px 0}
 .body h4{font-size:19px;margin:22px 0 8px;color:#ffca28}
-.body p{color:#c4ceda}
-.body ul,.body ol{color:#c4ceda;padding-left:22px}
+.body p{color:#dde9f4}
+.body ul,.body ol{color:#dde9f4;padding-left:22px}
 .body li{margin:6px 0}
 .tags span{display:inline-block;background:#ffffff10;border:1px solid #ffffff1c;border-radius:999px;padding:7px 11px;margin:3px;color:#dbe3ec;font-size:14px}
-.letoltes{background:#0d1622;border:1px solid #29abe055;border-radius:16px;padding:18px 20px;margin-top:20px}
+.letoltes{background:#12294dcc;border:1px solid #29abe055;border-radius:16px;padding:18px 20px;margin-top:20px}
 .letoltes h4{margin-top:0}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:18px}
 .gallery figure{margin:0}
 .gallery img{width:100%;height:104px;object-fit:cover;border-radius:12px;display:block;border:1px solid #ffffff1c}
-.gallery figcaption{font-size:.85em;color:#93a2b3;text-align:center;margin-top:6px}
+.gallery figcaption{font-size:.85em;color:#c3d4e4;text-align:center;margin-top:6px}
 
 /* ===== Műszakom ===== */
-.appbox{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;background:linear-gradient(135deg,#0e2a3a,#0d1219);border:1px solid #29abe055;border-radius:24px;padding:34px}
-.appbox p{color:#c4ceda}
-.appbox ul{color:#c4ceda;padding-left:22px}
+.appbox{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;background:linear-gradient(180deg,#17456e,#1e6a80);border:1px solid #29abe055;border-radius:24px;padding:34px}
+.appbox p{color:#e4eef7}
+.appbox ul{color:#e4eef7;padding-left:22px}
 .appbox li{margin:6px 0}
-.phone{background:#0a0e14;border:1px solid #ffffff2a;border-radius:28px;padding:22px;max-width:300px;margin:auto;width:100%}
+.phone{background:#10203f;border:1px solid #ffffff2a;border-radius:28px;padding:22px;max-width:300px;margin:auto;width:100%}
 .phone h4{margin:0 0 4px;font-size:20px}
 .phone .sub{color:#93a2b3;font-size:13px;margin-bottom:16px}
-.shift{display:flex;justify-content:space-between;background:#151b24;border:1px solid #ffffff1c;border-radius:12px;padding:10px 14px;margin:8px 0;font-weight:700}
+.shift{display:flex;justify-content:space-between;background:#1d3a63;border:1px solid #ffffff1c;border-radius:12px;padding:10px 14px;margin:8px 0;font-weight:700}
 .shift span:last-child{color:#ffca28}
 .shift.de span:last-child{color:#7dd87d}
 .shift.n span:last-child{color:#8ab6ff}
 .phone .sum{display:flex;gap:10px;margin-top:16px}
-.phone .sum div{flex:1;background:#151b24;border:1px solid #ffffff1c;border-radius:12px;padding:10px;text-align:center}
+.phone .sum div{flex:1;background:#1d3a63;border:1px solid #ffffff1c;border-radius:12px;padding:10px;text-align:center}
 .phone .sum b{display:block;font-size:19px}
 .phone .sum span{color:#93a2b3;font-size:12px}
 
 /* ===== Kívánságlista / Támogatás ===== */
-.panel{background:#101722;border:1px solid #ffffff1c;border-radius:24px;padding:30px}
-.panel p{color:#c4ceda}
-.vote{display:inline-block;background:#1d2a3a;color:#fff;border:1px solid #ffffff25;border-radius:999px;padding:12px 18px;font-weight:750;margin:5px}
+.panel{background:linear-gradient(180deg,#1d3a63e8,#27567de8);border:1px solid #ffffff2e;border-radius:24px;padding:30px;box-shadow:0 20px 55px #06101f66}
+.panel p{color:#e4eef7}
+.vote{display:inline-block;background:#274b73;color:#fff;border:1px solid #ffffff25;border-radius:999px;padding:12px 18px;font-weight:750;margin:5px}
 .vote:hover{background:#2e7d32}
-footer{color:#93a2b3;text-align:center;padding:44px 10px;font-size:.95em;border-top:1px solid #ffffff14;margin-top:56px}
+footer{color:#d7e5f0;text-align:center;padding:44px 10px;font-size:.95em;border-top:1px solid #ffffff14;margin-top:56px}
 footer img{vertical-align:middle}
 footer a{color:#29abe0}
 
@@ -110,7 +113,7 @@ footer a{color:#29abe0}
   .hero{padding:34px 24px}
   .hero p{font-size:17px}
   .hamburger{display:block}
-  nav.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0a0e14;border-bottom:1px solid #ffffff1f;padding:12px 16px 18px}
+  nav.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#16294f;border-bottom:1px solid #ffffff1f;padding:12px 16px 18px}
   nav.menu.nyitva{display:flex}
   nav.menu a{text-align:center}
   .card .img{height:230px}
@@ -124,31 +127,17 @@ footer a{color:#29abe0}
 .ful{display:none}
 .ful.aktiv-ful{display:block;animation:fulbe .25s ease}
 @keyframes fulbe{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.fulek-jelzes{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 0}
-.fulek-jelzes span{background:#ffffff10;border:1px solid #ffffff1c;border-radius:999px;padding:7px 13px;color:#dbe3ec;font-size:14px;font-weight:700}
-/* Nyitó: motor */
-.motor{display:grid;grid-template-columns:.85fr 1.4fr;gap:28px;align-items:center;background:linear-gradient(135deg,#1a1207,#101722);border:1px solid #ffca2855;border-radius:24px;padding:34px;margin-top:34px}
-.motor h2{font-size:32px}
-.motor p{color:#d7dee8}
-.motor-fotok{display:grid;grid-template-columns:1fr;gap:14px}
-.motor-foto{position:relative;aspect-ratio:2.1/1;border:1px solid #ffca2877;border-radius:20px;background:#0b0e12;overflow:hidden;margin:0}
-.motor-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.motor-foto figcaption{position:absolute;left:0;right:0;bottom:0;background:#000c;color:#fff;font-weight:800;padding:10px;z-index:2;text-align:center}
-.fo-kartyak{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:34px}
-.fo-kartya{background:#101722;border:1px solid #ffffff1c;border-radius:20px;padding:24px;display:block}
-.fo-kartya:hover{border-color:#e53935}
-.fo-kartya h3{margin:0 0 8px;font-size:22px}
-.fo-kartya p{color:#c4ceda;margin:0}
-@media(max-width:860px){.motor{grid-template-columns:1fr;padding:22px}}
-@media(max-width:560px){.motor-fotok{grid-template-columns:1fr}}
-/* Nyitó: mixer */
-.mixer{display:grid;grid-template-columns:.85fr 1.4fr;gap:28px;align-items:center;background:linear-gradient(135deg,#171126,#101722);border:1px solid #8e6cc855;border-radius:24px;padding:34px;margin-top:34px}
-.mixer h2{font-size:32px}
-.mixer p{color:#d7dee8}
-.mixer-foto{position:relative;aspect-ratio:1.42/1;border:1px solid #8e6cc877;border-radius:20px;background:#0b0e12;overflow:hidden;margin:0}
-.mixer-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.mixer-foto figcaption{position:absolute;left:0;right:0;bottom:0;background:#000c;color:#fff;font-weight:800;padding:10px;z-index:2;text-align:center}
-@media(max-width:860px){.mixer{grid-template-columns:1fr;padding:22px}}
+/* Nyitó: életképek — a mixer és a motor fotója csak itt, egyszer szerepel */
+.eletkepek{margin-top:34px}
+.eletkepek .lead{margin-bottom:20px}
+.eletkep-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.eletkep{overflow:hidden;background:linear-gradient(180deg,#22345e,#27567d);border:1px solid #ffffff2e;border-radius:24px;box-shadow:0 20px 55px #06101f80;margin:0}
+.eletkep:nth-child(2){background:linear-gradient(180deg,#3a2a52,#6a4a6e)}
+.eletkep img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.eletkep figcaption{padding:20px 24px 24px}
+.eletkep figcaption b{display:block;font-size:24px;margin-bottom:6px}
+.eletkep figcaption span{color:#e4eef7}
+@media(max-width:860px){.eletkep-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -174,10 +163,7 @@ footer a{color:#29abe0}
   <div class="hero">
     <div class="eyebrow">Bemutatkozás · Vigyori80</div>
     <h1>Szervusz, <em>Attila vagyok.</em></h1>
-    <p>Civilben teherautó-sofőr vagyok, mixerrel hordom a betont. Szabadidőmben fával barkácsolok, motorozom, PS4-játékokat magyarítok és hasznos telefonos alkalmazásokat készítek. Itt mindent külön fülön találsz meg, rendezetten.</p>
-    <a class="btn red" href="#magyaritasok">🎮 Magyarítások</a>
-    <a class="btn ghost" href="#alkalmazasok">📱 Alkalmazások</a>
-    <div class="fulek-jelzes"><span>🏠 Nyitóoldal</span><span>🎮 Magyarítások</span><span>📱 Alkalmazások</span><span>🗳️ Kívánságlista</span><span>☕ Támogatás</span></div>
+    <p>Civilben teherautó-sofőr vagyok, mixerrel hordom a betont. Szabadidőmben fával barkácsolok, motorozom, PS4-játékokat magyarítok és hasznos telefonos alkalmazásokat készítek. Ez az oldal rólam szól — a munkáimat a felső menüben találod, külön füleken.</p>
     <div class="stats">
       <div class="stat"><b>2</b><span>kész PS4-magyarítás</span></div>
       <div class="stat"><b>1</b><span>telefonos alkalmazás</span></div>
@@ -188,44 +174,22 @@ footer a{color:#29abe0}
   <div class="about">
     <h2>Rólam röviden</h2>
     <p>Angolul sem beszélek rendesen, mégis játékokat magyarítok — mesterséges intelligencia segítségével, a csomagokat lépésről lépésre, képernyőképekkel ellenőrizve rakom össze. Szabály nálam: bizonyítatlan csomag nem megy fel sehova — előbb nálam működjön élesben, utána mehet másokhoz. A magyarítások ingyenesek, pénzért nem árulom őket.</p>
-    <p class="facts">🚛 Mixeres sofőr · 🪵 Fa barkácsolás · 🏍️ Motorozás · 🎮 PS4, GoldHEN · 📱 Alkalmazások</p>
   </div>
 
-  <div class="mixer">
-    <div>
-      <div class="eyebrow">Munka</div>
-      <h2>A mixerem</h2>
-      <p>Civilben teherautó-sofőr vagyok: ezzel a mixerrel hordom a betont a gyárakból az építkezésekre. A fotón a háttér homályos, a mixer éles — ő a főszereplő.</p>
-    </div>
-    <figure class="mixer-foto">
-      <img src="kepek/mixer.jpg" alt="MAN betonmixer teherautóm, homályos háttérrel" loading="lazy">
-      <figcaption>MAN mixer — ezzel hordom a betont</figcaption>
-    </figure>
-  </div>
-
-  <div class="motor">
-    <div>
-      <div class="eyebrow">Motorozás</div>
-      <h2>A motorom: 1997-es Honda CBR 900RR</h2>
-      <p>Motorozni nagyon szeretek. A gépem egy 1997-es Honda CBR 900RR FireBlade — itt van róla két fotó.</p>
-    </div>
-    <div class="motor-fotok">
-      <figure class="motor-foto">
-        <img src="kepek/motor.jpg" alt="1997-es Honda CBR 900RR FireBlade motorom oldalról" loading="lazy">
-        <figcaption>1997 Honda CBR 900RR</figcaption>
+  <div class="eletkepek">
+    <div class="eyebrow">Életképek</div>
+    <h2>Munka és motor</h2>
+    <p class="lead">Két kép rólam: a mixer, amivel dolgozom, és a motor, amivel szabadidőmben gurulok. Később ide kerülnek majd az új életképek is.</p>
+    <div class="eletkep-grid">
+      <figure class="eletkep">
+        <img src="kepek/mixer.jpg" alt="MAN betonmixer teherautóm, homályos háttérrel" loading="lazy">
+        <figcaption><b>A mixerem</b><span>MAN mixer — ezzel hordom a betont a gyárakból az építkezésekre.</span></figcaption>
       </figure>
-      <figure class="motor-foto">
-        <img src="kepek/motor2.jpg" alt="1997-es Honda CBR 900RR FireBlade motorom elölről" loading="lazy">
-        <figcaption>Honda CBR 900RR FireBlade</figcaption>
+      <figure class="eletkep">
+        <img src="kepek/motor.jpg" alt="1997-es Honda CBR 900RR FireBlade motorom" loading="lazy">
+        <figcaption><b>A motorom</b><span>1997-es Honda CBR 900RR FireBlade — motorozni nagyon szeretek.</span></figcaption>
       </figure>
     </div>
-  </div>
-
-  <div class="fo-kartyak">
-    <a class="fo-kartya" href="#magyaritasok"><h3>🎮 Magyarítások</h3><p>Mafia III és Sniper Elite 5 PS4-re, ingyen, bizonyított csomagokkal. →</p></a>
-    <a class="fo-kartya" href="#alkalmazasok"><h3>📱 Alkalmazások</h3><p>Műszakom kórházi műszakapp — és ami ezután készül, az is ide kerül. →</p></a>
-    <a class="fo-kartya" href="#kivansaglista"><h3>🗳️ Kívánságlista</h3><p>Szavazz, mi legyen a következő magyarítás. →</p></a>
-    <a class="fo-kartya" href="#tamogatas"><h3>☕ Támogatás</h3><p>Egy kávéval segítheted a következő csomagot. →</p></a>
   </div>
 </section>
 
@@ -324,7 +288,7 @@ footer a{color:#29abe0}
         <li>🎨 6 skin, 12 elrendezés, kezdőképernyő-widget</li>
         <li>🔔 Emlékeztető a következő műszakra, beépített súgó</li>
       </ul>
-      <a class="btn red" href="https://github.com/szaat80/Muszakom">⬇ Műszakom letöltése — GitHub</a> <a class="btn ghost" href="muszakom-web/">🌐 Műszakom webes (iPhone-ra is)</a>
+      <a class="btn red" href="https://github.com/szaat80/Muszakom">⬇ Műszakom letöltése — GitHub</a>
       <p class="note">Androidra telepíthető APK. A Play Áruházas megjelenés előkészítés alatt: 7 nap ingyenes próba, utána egyszeri díj tervezett.</p>
     </div>
     <div class="phone" aria-hidden="true">
