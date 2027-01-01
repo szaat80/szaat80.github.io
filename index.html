@@ -3,301 +3,376 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vigyori80 — PS4 játék-magyarítások</title>
-<meta name="description" content="Ingyenes rajongói PS4 magyarítások: Mafia III és Sniper Elite 5. Készítette: Vigyori80.">
+<title>Vigyori80 — Bemutatkozás, PS4 magyarítások és alkalmazások</title>
+<meta name="description" content="Ingyenes rajongói PS4 magyarítások (Mafia III, Sniper Elite 5 egygombos telepítővel) és a Műszakom kórházi műszakapp. Készítette: Vigyori80.">
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#07090d;color:#f3f5f7;line-height:1.6}
-a{text-decoration:none}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#07090d;color:#f3f5f7;line-height:1.6}
+a{text-decoration:none;color:inherit}
 .wrap{max-width:1180px;margin:auto;padding:0 28px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;flex-wrap:wrap;gap:10px}
-.logo{font-size:25px;font-weight:900;letter-spacing:.02em}
-.logo span{color:#e53935}
-.flag{display:inline-flex;width:34px;height:23px;border-radius:5px;overflow:hidden;vertical-align:-4px;margin-right:10px;box-shadow:0 0 0 1px #ffffff33}
+
+/* ===== Felső menüsáv ===== */
+header{position:sticky;top:0;z-index:50;background:#0a0e14f2;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff1f}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-size:24px;font-weight:900;letter-spacing:.02em;white-space:nowrap}
+.logo b{color:#e53935}
+.flag{display:inline-flex;flex-direction:column;width:32px;height:22px;border-radius:5px;overflow:hidden;vertical-align:-3px;margin-right:10px;box-shadow:0 0 0 1px #ffffff33}
 .flag i{flex:1}
 .flag i:nth-child(1){background:#cd2a3e}
 .flag i:nth-child(2){background:#fff}
 .flag i:nth-child(3){background:#436f4d}
-.links{color:#c8d0da;font-weight:650}
-.links a{color:inherit;margin-left:26px}
-.hero{position:relative;overflow:hidden;border:1px solid #ffffff1f;border-radius:28px;padding:58px;background:linear-gradient(90deg,#080b10f2 0%,#080b10cc 52%,#080b1040),url('kepek/jatekmenet.jpg') center/cover;box-shadow:0 28px 80px #0009}
+nav.menu{display:flex;gap:6px;flex-wrap:wrap}
+nav.menu a{padding:9px 16px;border-radius:999px;font-weight:700;color:#c8d0da;border:1px solid transparent}
+nav.menu a:hover{background:#ffffff12;color:#fff}
+nav.menu a.aktiv{background:#d92323;color:#fff}
+nav.menu a.tamogatas{background:#29abe0;color:#fff}
+.hamburger{display:none;background:none;border:1px solid #ffffff33;border-radius:10px;color:#fff;font-size:22px;padding:6px 14px;cursor:pointer}
+
+/* ===== Általános ===== */
+section{padding:56px 0 8px}
 .eyebrow{color:#ffca28;font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
-h1{font-size:64px;line-height:.98;margin:16px 0 20px;max-width:680px}
+h1{font-size:60px;line-height:1.0;margin:16px 0 20px;max-width:700px}
 h1 em{color:#e53935;font-style:normal}
-.hero p{font-size:20px;line-height:1.55;color:#d7dee8;max-width:650px}
-.btn{display:inline-block;padding:15px 24px;border-radius:13px;font-weight:850;margin:12px 10px 0 0}
+h2{font-size:38px;margin:0 0 8px}
+.lead{color:#c4ceda;font-size:18px;max-width:760px;margin:0 0 28px}
+.btn{display:inline-block;padding:15px 24px;border-radius:13px;font-weight:850;margin:10px 10px 0 0;border:0;cursor:pointer}
 .red{background:#d92323;color:#fff;box-shadow:0 12px 30px #d9232355}
 .kofi{background:#29abe0;color:#fff}
+.ghost{background:#1d2a3a;color:#fff;border:1px solid #ffffff25}
+.note{color:#93a2b3;font-size:.95em}
+code{background:#0b0e12;padding:2px 7px;border-radius:6px;color:#ffca28;word-break:break-all}
+
+/* ===== Főoldal ===== */
+.hero{position:relative;overflow:hidden;border:1px solid #ffffff1f;border-radius:28px;padding:58px;margin-top:36px;background:linear-gradient(90deg,#080b10f2 0%,#080b10cc 52%,#080b1040),url('kepek/jatekmenet.jpg') center/cover;box-shadow:0 28px 80px #0009}
+.hero p{font-size:20px;line-height:1.55;color:#d7dee8;max-width:650px}
 .stats{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
 .stat{background:#0d1219cc;border:1px solid #ffffff1c;border-radius:16px;padding:15px 19px}
 .stat b{font-size:24px;display:block}
 .stat span{color:#aeb9c6;font-size:13px}
-h2{font-size:36px;margin:52px 0 20px}
 .about{background:#101722;border:1px solid #ffffff1c;border-radius:24px;padding:30px;margin-top:34px}
 .about p{color:#c4ceda;margin:0 0 14px}
 .about .facts{font-weight:700;color:#dbe3ec}
-.note{color:#93a2b3;font-size:.95em}
+
+/* ===== Kártyák ===== */
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .card{overflow:hidden;background:linear-gradient(180deg,#151b24,#0d1219);border:1px solid #ffffff1c;border-radius:24px;box-shadow:0 20px 55px #0008}
-.card .img{height:330px;position:relative}
+.card .img{height:300px;position:relative}
 .card .img img{width:100%;height:100%;object-fit:cover;display:block}
 .card .img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#0d1219)}
 .hu{position:absolute;z-index:2;top:18px;right:18px;background:#d92323;color:#fff;font-weight:950;padding:8px 13px;border-radius:999px;box-shadow:0 8px 24px #0008}
 .version{position:absolute;z-index:2;left:20px;bottom:16px;background:#000a;border:1px solid #fff3;padding:7px 11px;border-radius:999px;font-weight:800;color:#fff}
 .body{padding:8px 26px 28px}
-.body h3{font-size:31px;margin:8px 0}
+.body h3{font-size:30px;margin:8px 0}
 .body h4{font-size:19px;margin:22px 0 8px;color:#ffca28}
 .body p{color:#c4ceda}
 .body ul,.body ol{color:#c4ceda;padding-left:22px}
 .body li{margin:6px 0}
 .tags span{display:inline-block;background:#ffffff10;border:1px solid #ffffff1c;border-radius:999px;padding:7px 11px;margin:3px;color:#dbe3ec;font-size:14px}
-code{background:#0b0e12;padding:2px 7px;border-radius:6px;color:#ffca28;word-break:break-all}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:18px}
+.letoltes{background:#0d1622;border:1px solid #29abe055;border-radius:16px;padding:18px 20px;margin-top:20px}
+.letoltes h4{margin-top:0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:18px}
 .gallery figure{margin:0}
-.gallery img{width:100%;height:110px;object-fit:cover;border-radius:12px;display:block;border:1px solid #ffffff1c}
+.gallery img{width:100%;height:104px;object-fit:cover;border-radius:12px;display:block;border:1px solid #ffffff1c}
 .gallery figcaption{font-size:.85em;color:#93a2b3;text-align:center;margin-top:6px}
-.wish{margin:34px 0;background:#101722;border:1px solid #ffffff1c;border-radius:24px;padding:30px}
-.wish h2{margin-top:0}
-.wish p{color:#c4ceda}
+
+/* ===== Műszakom ===== */
+.appbox{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;background:linear-gradient(135deg,#0e2a3a,#0d1219);border:1px solid #29abe055;border-radius:24px;padding:34px}
+.appbox p{color:#c4ceda}
+.appbox ul{color:#c4ceda;padding-left:22px}
+.appbox li{margin:6px 0}
+.phone{background:#0a0e14;border:1px solid #ffffff2a;border-radius:28px;padding:22px;max-width:300px;margin:auto;width:100%}
+.phone h4{margin:0 0 4px;font-size:20px}
+.phone .sub{color:#93a2b3;font-size:13px;margin-bottom:16px}
+.shift{display:flex;justify-content:space-between;background:#151b24;border:1px solid #ffffff1c;border-radius:12px;padding:10px 14px;margin:8px 0;font-weight:700}
+.shift span:last-child{color:#ffca28}
+.shift.de span:last-child{color:#7dd87d}
+.shift.n span:last-child{color:#8ab6ff}
+.phone .sum{display:flex;gap:10px;margin-top:16px}
+.phone .sum div{flex:1;background:#151b24;border:1px solid #ffffff1c;border-radius:12px;padding:10px;text-align:center}
+.phone .sum b{display:block;font-size:19px}
+.phone .sum span{color:#93a2b3;font-size:12px}
+
+/* ===== Kívánságlista / Támogatás ===== */
+.panel{background:#101722;border:1px solid #ffffff1c;border-radius:24px;padding:30px}
+.panel p{color:#c4ceda}
 .vote{display:inline-block;background:#1d2a3a;color:#fff;border:1px solid #ffffff25;border-radius:999px;padding:12px 18px;font-weight:750;margin:5px}
 .vote:hover{background:#2e7d32}
-.links-box{background:#101722;border:1px solid #ffffff1c;border-radius:24px;padding:30px;margin-bottom:20px}
-.links-box ul{color:#c4ceda;padding-left:22px}
-.links-box a{color:#29abe0}
-footer{color:#93a2b3;text-align:center;padding:30px 10px 44px;font-size:.95em}
+footer{color:#93a2b3;text-align:center;padding:44px 10px;font-size:.95em;border-top:1px solid #ffffff14;margin-top:56px}
 footer img{vertical-align:middle}
-@media(max-width:800px){
+footer a{color:#29abe0}
+
+@media(max-width:860px){
   .wrap{padding:0 16px}
-  .grid{grid-template-columns:1fr}
-  h1{font-size:42px}
-  h2{font-size:29px}
+  .grid,.appbox{grid-template-columns:1fr}
+  h1{font-size:40px}
+  h2{font-size:30px}
   .hero{padding:34px 24px}
   .hero p{font-size:17px}
-  .links{display:none}
-  .card .img{height:240px}
+  .hamburger{display:block}
+  nav.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0a0e14;border-bottom:1px solid #ffffff1f;padding:12px 16px 18px}
+  nav.menu.nyitva{display:flex}
+  nav.menu a{text-align:center}
+  .card .img{height:230px}
   .body{padding:8px 20px 24px}
-  .body h3{font-size:26px}
-  .about,.wish,.links-box{padding:22px}
   .btn{display:block;text-align:center;margin-right:0}
   .vote{display:block;text-align:center}
+  .about,.panel,.appbox{padding:22px}
 }
+
+/* ===== Fülek ===== */
+.ful{display:none}
+.ful.aktiv-ful{display:block;animation:fulbe .25s ease}
+@keyframes fulbe{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fulek-jelzes{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 0}
+.fulek-jelzes span{background:#ffffff10;border:1px solid #ffffff1c;border-radius:999px;padding:7px 13px;color:#dbe3ec;font-size:14px;font-weight:700}
+/* Nyitó: motor */
+.motor{display:grid;grid-template-columns:.85fr 1.4fr;gap:28px;align-items:center;background:linear-gradient(135deg,#1a1207,#101722);border:1px solid #ffca2855;border-radius:24px;padding:34px;margin-top:34px}
+.motor h2{font-size:32px}
+.motor p{color:#d7dee8}
+.motor-fotok{display:grid;grid-template-columns:1fr;gap:14px}
+.motor-foto{position:relative;aspect-ratio:2.1/1;border:1px solid #ffca2877;border-radius:20px;background:#0b0e12;overflow:hidden;margin:0}
+.motor-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.motor-foto figcaption{position:absolute;left:0;right:0;bottom:0;background:#000c;color:#fff;font-weight:800;padding:10px;z-index:2;text-align:center}
+.fo-kartyak{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:34px}
+.fo-kartya{background:#101722;border:1px solid #ffffff1c;border-radius:20px;padding:24px;display:block}
+.fo-kartya:hover{border-color:#e53935}
+.fo-kartya h3{margin:0 0 8px;font-size:22px}
+.fo-kartya p{color:#c4ceda;margin:0}
+@media(max-width:860px){.motor{grid-template-columns:1fr;padding:22px}}
+@media(max-width:560px){.motor-fotok{grid-template-columns:1fr}}
+/* Nyitó: mixer */
+.mixer{display:grid;grid-template-columns:.85fr 1.4fr;gap:28px;align-items:center;background:linear-gradient(135deg,#171126,#101722);border:1px solid #8e6cc855;border-radius:24px;padding:34px;margin-top:34px}
+.mixer h2{font-size:32px}
+.mixer p{color:#d7dee8}
+.mixer-foto{position:relative;aspect-ratio:1.42/1;border:1px solid #8e6cc877;border-radius:20px;background:#0b0e12;overflow:hidden;margin:0}
+.mixer-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.mixer-foto figcaption{position:absolute;left:0;right:0;bottom:0;background:#000c;color:#fff;font-weight:800;padding:10px;z-index:2;text-align:center}
+@media(max-width:860px){.mixer{grid-template-columns:1fr;padding:22px}}
 </style>
 </head>
 <body>
+
+<header>
+  <div class="wrap navbar">
+    <a class="logo" href="#fooldal"><span class="flag"><i></i><i></i><i></i></span>Vigyori<b>80</b></a>
+    <button class="hamburger" id="hamburger" aria-label="Menü">☰</button>
+    <nav class="menu" id="menu">
+      <a href="#fooldal">Nyitóoldal</a>
+      <a href="#magyaritasok">Magyarítások</a>
+      <a href="#alkalmazasok">Alkalmazások</a>
+      <a href="#kivansaglista">Kívánságlista</a>
+      <a class="tamogatas" href="#tamogatas">☕ Támogatás</a>
+    </nav>
+  </div>
+</header>
+
 <div class="wrap">
 
-<nav>
-  <div class="logo"><span class="flag"><i></i><i></i><i></i></span>Vigyori<span>80</span></div>
-  <div class="links">
-    <a href="#bemutatkozas">Bemutatkozás</a>
-    <a href="#magyaritasok">Magyarítások</a>
-    <a href="#muszakom">Műszakom</a>
-    <a href="#kivansag">Kívánságlista</a>
-    <a href="https://ko-fi.com/N0L42DFFL4">Ko-fi</a>
+<!-- ================= FŐOLDAL ================= -->
+<section id="fooldal" class="ful aktiv-ful" style="padding-top:0">
+  <div class="hero">
+    <div class="eyebrow">Bemutatkozás · Vigyori80</div>
+    <h1>Szervusz, <em>Attila vagyok.</em></h1>
+    <p>Civilben teherautó-sofőr vagyok, mixerrel hordom a betont. Szabadidőmben fával barkácsolok, motorozom, PS4-játékokat magyarítok és hasznos telefonos alkalmazásokat készítek. Itt mindent külön fülön találsz meg, rendezetten.</p>
+    <a class="btn red" href="#magyaritasok">🎮 Magyarítások</a>
+    <a class="btn ghost" href="#alkalmazasok">📱 Alkalmazások</a>
+    <div class="fulek-jelzes"><span>🏠 Nyitóoldal</span><span>🎮 Magyarítások</span><span>📱 Alkalmazások</span><span>🗳️ Kívánságlista</span><span>☕ Támogatás</span></div>
+    <div class="stats">
+      <div class="stat"><b>2</b><span>kész PS4-magyarítás</span></div>
+      <div class="stat"><b>1</b><span>telefonos alkalmazás</span></div>
+      <div class="stat"><b>1997</b><span>Honda CBR 900RR</span></div>
+    </div>
   </div>
-</nav>
 
-<section class="hero">
-  <div class="eyebrow">Ingyenes rajongói fordítások · PS4 · GoldHEN</div>
-  <h1>Játssz magyarul. <em>Bizonyított csomagokkal.</em></h1>
-  <p>PS4 játék-magyarítások Vigyori80-tól. Előbb nálam működik élesben, utána kerül ki másokhoz — telepítési leírással, képekkel és őszinte jelöléssel.</p>
-  <a class="btn red" href="#magyaritasok">Magyarítások letöltése</a>
-  <a class="btn kofi" href="https://ko-fi.com/N0L42DFFL4">☕ Támogatás Ko-fi-n</a>
-  <div class="stats">
-    <div class="stat"><b>2</b><span>kész magyarítás</span></div>
-    <div class="stat"><b>v1.0</b><span>mindkettő letölthető</span></div>
-    <div class="stat"><b>0 Ft</b><span>a fordítás ingyenes</span></div>
+  <div class="about">
+    <h2>Rólam röviden</h2>
+    <p>Angolul sem beszélek rendesen, mégis játékokat magyarítok — mesterséges intelligencia segítségével, a csomagokat lépésről lépésre, képernyőképekkel ellenőrizve rakom össze. Szabály nálam: bizonyítatlan csomag nem megy fel sehova — előbb nálam működjön élesben, utána mehet másokhoz. A magyarítások ingyenesek, pénzért nem árulom őket.</p>
+    <p class="facts">🚛 Mixeres sofőr · 🪵 Fa barkácsolás · 🏍️ Motorozás · 🎮 PS4, GoldHEN · 📱 Alkalmazások</p>
+  </div>
+
+  <div class="mixer">
+    <div>
+      <div class="eyebrow">Munka</div>
+      <h2>A mixerem</h2>
+      <p>Civilben teherautó-sofőr vagyok: ezzel a mixerrel hordom a betont a gyárakból az építkezésekre. A fotón a háttér homályos, a mixer éles — ő a főszereplő.</p>
+    </div>
+    <figure class="mixer-foto">
+      <img src="kepek/mixer.jpg" alt="MAN betonmixer teherautóm, homályos háttérrel" loading="lazy">
+      <figcaption>MAN mixer — ezzel hordom a betont</figcaption>
+    </figure>
+  </div>
+
+  <div class="motor">
+    <div>
+      <div class="eyebrow">Motorozás</div>
+      <h2>A motorom: 1997-es Honda CBR 900RR</h2>
+      <p>Motorozni nagyon szeretek. A gépem egy 1997-es Honda CBR 900RR FireBlade — itt van róla két fotó.</p>
+    </div>
+    <div class="motor-fotok">
+      <figure class="motor-foto">
+        <img src="kepek/motor.jpg" alt="1997-es Honda CBR 900RR FireBlade motorom oldalról" loading="lazy">
+        <figcaption>1997 Honda CBR 900RR</figcaption>
+      </figure>
+      <figure class="motor-foto">
+        <img src="kepek/motor2.jpg" alt="1997-es Honda CBR 900RR FireBlade motorom elölről" loading="lazy">
+        <figcaption>Honda CBR 900RR FireBlade</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="fo-kartyak">
+    <a class="fo-kartya" href="#magyaritasok"><h3>🎮 Magyarítások</h3><p>Mafia III és Sniper Elite 5 PS4-re, ingyen, bizonyított csomagokkal. →</p></a>
+    <a class="fo-kartya" href="#alkalmazasok"><h3>📱 Alkalmazások</h3><p>Műszakom kórházi műszakapp — és ami ezután készül, az is ide kerül. →</p></a>
+    <a class="fo-kartya" href="#kivansaglista"><h3>🗳️ Kívánságlista</h3><p>Szavazz, mi legyen a következő magyarítás. →</p></a>
+    <a class="fo-kartya" href="#tamogatas"><h3>☕ Támogatás</h3><p>Egy kávéval segítheted a következő csomagot. →</p></a>
   </div>
 </section>
 
-<section class="about" id="bemutatkozas">
-  <h2 style="margin-top:0">Bemutatkozás</h2>
-  <p>Civilben teherautó-sofőr vagyok, mixerrel hordom a betont. Szabadidőmben fával barkácsolok, motorozom, és játékokat magyarítok — pedig angolul sem beszélek rendesen. A fordításokat mesterséges intelligencia segítségével készítem, a csomagokat lépésről lépésre, képernyőképekkel ellenőrizve rakom össze. Szabály nálam: bizonyítatlan csomag nem megy fel sehova — előbb nálam működjön, utána mehet másokhoz.</p>
-  <p class="facts">🚛 Mixeres sofőr · 🪵 Fa barkácsolás · 🏍️ 1997-es Honda CBR 900RR · 🎮 PS4, GoldHEN</p>
-  <p class="note">A magyarítások ingyenesek, pénzért nem árulom őket. Ha tetszik a munkám, egy kávéval támogathatod a következő magyarítást. Köszönöm!</p>
-  <a class="btn kofi" href="https://ko-fi.com/N0L42DFFL4">☕ Támogatás Ko-fi-n</a>
-</section>
+<!-- ================= MAGYARÍTÁSOK ================= -->
+<section id="magyaritasok" class="ful">
+  <div class="eyebrow">PS4 · GoldHEN</div>
+  <h2>Magyarítások</h2>
+  <p class="lead">Két kész, élesben bizonyított csomag. Mindkettő ingyenes, telepítési leírással. A magyarítások hamarosan a <strong>gep.monster</strong> oldalon is elérhetők lesznek Vigyori80 néven — a fordítói jelentkezésemet már jóváhagyták.</p>
 
-<h2 id="magyaritasok">Kész magyarítások</h2>
-<section class="grid">
+  <div class="grid">
 
-<article class="card">
-  <div class="img">
-    <img src="kepek/fomenu.jpg" alt="Mafia III magyar főmenü">
-    <span class="hu">HU</span>
-    <span class="version">v1.0 · Patch PKG</span>
-  </div>
-  <div class="body">
-    <h3>Mafia III: Definitive Edition</h3>
-    <p><strong>Kész — fent a GitHubon, DLC-kkel is működik.</strong></p>
-    <p>Teljes magyar szöveg PS4-re, frissítőcsomag (patch PKG) formájában: gyári játékikon, gyári háttérképek, gyári háttérzene, magyar frissítési napló. A DLC-k szövegei is magyarok, élesben tesztelve.</p>
-    <div class="tags"><span>CUSA03617</span><span>1.12</span><span>DLC-k magyarul</span></div>
-    <h4>Telepítés</h4>
-    <ul>
-      <li>PS4 GoldHEN-nel, Mafia III: Definitive Edition (CUSA03617), 1.12-es verzió</li>
-      <li>PKG a PS4 <code>/data/pkg</code> mappájába vagy USB gyökerébe, majd Beállítások → Debug Settings → Game → Package Installer</li>
-      <li>A mentéseidet nem érinti</li>
-    </ul>
-    <a class="btn red" href="https://github.com/szaat80/mafia3-magyaritas-ps4">⬇ Letöltés GitHubról</a>
-    <div class="gallery">
-      <figure><img src="kepek/fomenu.jpg" alt="Mafia III magyar főmenü"><figcaption>Magyar főmenü</figcaption></figure>
-      <figure><img src="kepek/terkep.jpg" alt="Mafia III magyar térkép"><figcaption>Magyar térkép</figcaption></figure>
-      <figure><img src="kepek/halallista.jpg" alt="Mafia III magyar halállista"><figcaption>Halállista magyarul</figcaption></figure>
-      <figure><img src="kepek/jatekmenet.jpg" alt="Mafia III játékmenet magyar felirattal"><figcaption>Játékmenet magyar felirattal</figcaption></figure>
-      <figure><img src="kepek/beallitasok.jpg" alt="Mafia III magyar beállítások"><figcaption>Beállítások magyarul</figcaption></figure>
-      <figure><img src="kepek/kontroller.jpg" alt="Mafia III magyar irányítás"><figcaption>Irányítás magyarul</figcaption></figure>
+  <article class="card">
+    <div class="img">
+      <img src="kepek/fomenu.jpg" alt="Mafia III magyar főmenü">
+      <span class="hu">HU</span>
+      <span class="version">v1.0 · Patch PKG</span>
     </div>
-  </div>
-</article>
-
-<article class="card">
-  <div class="img">
-    <img src="kepek/sniper-borito.jpg" alt="Sniper Elite 5 magyarítás borító">
-    <span class="hu">HU</span>
-    <span class="version">v1.0 · GoldHEN AFR</span>
-  </div>
-  <div class="body">
-    <h3>Sniper Elite 5</h3>
-    <p><strong>Kész — fent a GitHubon v1.0 kiadásban. A menü, a célkitűzések és a feliratok magyarul, a hang angol marad.</strong> A DLC-küldetések szövegei is benne vannak.</p>
-    <div class="tags"><span>CUSA16164</span><span>1.28 frissítés</span><span>AFR plugin</span><span>2,6 MB</span></div>
-    <h4>Hogyan működik?</h4>
-    <p>Ez a csomag nem frissítőcsomag, hanem a GoldHEN <strong>AFR pluginja</strong> tölti be a magyar szövegfájlokat futás közben. A játék fájljaihoz nem nyúl, a mentésedet nem érinti, eltávolítani egy mappa törlésével lehet. A csomag csak a magyar szövegfájlokat tartalmazza (2,6 MB), a játékot nem.</p>
-    <h4>Amire szükséged lesz</h4>
-    <ul>
-      <li>PS4 GoldHEN-nel</li>
-      <li>Sniper Elite 5 (CUSA16164), 1.28 frissítéssel</li>
-      <li>GoldHEN AFR plugin (<code>afr.prx</code>)</li>
-    </ul>
-    <h4>Telepítés röviden</h4>
-    <ol>
-      <li>A játék legyen teljesen bezárva.</li>
-      <li>A <code>/data/GoldHEN/plugins.ini</code> fájlban legyen benne:<br><code>[CUSA16164]</code><br><code>/data/GoldHEN/plugins/afr.prx</code></li>
-      <li>GoldHEN menü → Plugin Settings → <strong>Enable Plugins Loader</strong> bekapcsolva.</li>
-      <li>Másold a csomag <code>AFR/CUSA16164</code> mappáját FTP-vel (pl. FileZilla) a PS4 <code>/data/GoldHEN/AFR</code> mappájába.</li>
-      <li>Indítsd a játékot — magyarul indul.</li>
-    </ol>
-    <p>Eltávolítás: töröld vagy nevezd át a <code>/data/GoldHEN/AFR/CUSA16164</code> mappát.</p>
-    <a class="btn red" href="https://github.com/szaat80/sniper-elite5-magyaritas-ps4">⬇ Letöltés GitHubról</a>
-    <p class="note">Letöltés: AFR csomag (Sniper-Elite-5-magyaritas-PS4-v1.0.zip) vagy egygombos telepítő PKG a GitHub kiadásból.</p>
-    <div class="gallery">
-      <figure><img src="kepek/sniper-inditas.jpg" alt="Sniper Elite 5 magyar indítóképernyő"><figcaption>Magyar indítóképernyő</figcaption></figure>
-      <figure><img src="kepek/sniper-ikon.jpg" alt="Sniper Elite 5 magyarítás ikon a PS4 főképernyőjén"><figcaption>MAGYARÍTÁS ikon a főképernyőn</figcaption></figure>
-      <figure><img src="kepek/sniper-borito.jpg" alt="Sniper Elite 5 magyarítás borító"><figcaption>Borító</figcaption></figure>
-    </div>
-  </div>
-</article>
-
-</section>
-
-<style>
-.muszakom{margin:34px 0;background:linear-gradient(180deg,#101c26,#0d1219);border:1px solid #2dd4bf33;border-radius:24px;padding:34px;box-shadow:0 20px 55px #0008}
-.muszakom .fej{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-.muszakom .ikon{width:96px;height:96px;border-radius:22px}
-.muszakom h2{margin:0;font-size:44px;line-height:1.05}
-.muszakom .alcim{color:#99f6e4;font-size:21px;margin:6px 0 0}
-.muszakom p{color:#c4ceda;font-size:18px;max-width:760px}
-.muszakom .letoltes{display:inline-block;background:#0d9488;color:#fff;font-size:24px;font-weight:900;padding:20px 36px;border-radius:16px;margin:14px 0 6px;box-shadow:0 12px 30px #0d948855}
-.muszakom .letoltes:hover{background:#14b8a6}
-.muszakom .verzio{color:#93a2b3;font-size:16px;margin:8px 0 0}
-.muszakom .oszlopok{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px}
-.muszakom h3{font-size:26px;margin:0 0 12px;color:#f3f5f7}
-.muszakom ol,.muszakom ul{color:#c4ceda;font-size:18px;padding-left:26px;margin:0}
-.muszakom li{margin:10px 0}
-.muszakom .funkciok{list-style:none;padding-left:0}
-.muszakom .funkciok li:before{content:"✓ ";color:#2dd4bf;font-weight:900}
-.muszakom .kepek{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:28px}
-.muszakom .kepek figure{margin:0}
-.muszakom .kepek img{width:100%;border-radius:14px;border:1px solid #ffffff1c;display:block}
-.muszakom .kepek figcaption{color:#93a2b3;text-align:center;font-size:.9em;margin-top:6px}
-.muszakom .video{margin-top:28px;text-align:center}
-.muszakom .video video{width:100%;max-width:400px;border-radius:18px;border:1px solid #ffffff1c}
-.muszakom .utmutato{margin-top:28px;text-align:center}
-.muszakom .utmutato img{width:100%;max-width:520px;border-radius:18px;border:1px solid #ffffff1c}
-@media(max-width:800px){
-  .muszakom{padding:22px}
-  .muszakom h2{font-size:34px}
-  .muszakom .oszlopok{grid-template-columns:1fr}
-  .muszakom .letoltes{display:block;text-align:center;font-size:22px}
-}
-</style>
-
-<section class="muszakom" id="muszakom">
-  <div class="fej">
-    <img class="ikon" src="kepek/muszakom-ikon.png" alt="Műszakom ikon">
-    <div>
-      <h2>Műszakom</h2>
-      <p class="alcim">Kórházi műszakbeosztás telefonon</p>
-    </div>
-  </div>
-
-  <p>Fotózd le a papír beosztást — a program felismeri, és megmutatja:
-     kivel leszel egy műszakban, kit váltasz le, ki vált le téged,
-     hány műszakod és mennyi plusz/mínusz órád van.</p>
-
-  <a class="letoltes" href="https://github.com/szaat80/Muszakom/releases/download/v4.6/Muszakom46.apk">⬇ Letöltés Androidra</a>
-  <p class="verzio">v4.6 · ingyenes · reklám nélkül · az adat a telefonodon marad</p>
-
-  <div class="oszlopok">
-    <div>
-      <h3>Telepítés 4 lépésben</h3>
-      <ol>
-        <li>Koppints a <b>Letöltés Androidra</b> gombra</li>
-        <li>Telepítéskor egyszer engedélyezd az „ismeretlen forrásból” telepítést</li>
-        <li>Nyisd meg a programot, a <b>Beolvasás</b> fülön fotózd le a beosztást közelről, egyenesen, jó fényben</li>
-        <li>Írd be a saját neved, nézd át a sárga cellákat, és mentsd el</li>
-      </ol>
-    </div>
-    <div>
-      <h3>Mit mutat a program?</h3>
-      <ul class="funkciok">
-        <li>Kivel leszel egy műszakban</li>
-        <li>Kit váltasz le, és ki vált le téged</li>
-        <li>Havi műszakszám és plusz/mínusz óra</li>
-        <li>Widget a kezdőképernyőre</li>
-        <li>Emlékeztető műszak előtt</li>
-        <li>Csere, szabadság, betegnap kézzel beírható</li>
+    <div class="body">
+      <h3>Mafia III: Definitive Edition</h3>
+      <p><strong>Kész — fent a GitHubon, DLC-kkel is működik.</strong></p>
+      <p>Teljes magyar szöveg PS4-re, frissítőcsomag (patch PKG) formájában: gyári játékikon, gyári háttérképek, gyári háttérzene, magyar frissítési napló. A DLC-k szövegei is magyarok, élesben tesztelve.</p>
+      <div class="tags"><span>CUSA03617</span><span>1.12</span><span>DLC-k magyarul</span></div>
+      <h4>Telepítés</h4>
+      <ul>
+        <li>PS4 GoldHEN-nel, Mafia III: Definitive Edition (CUSA03617), 1.12-es verzió</li>
+        <li>PKG a PS4 <code>/data/pkg</code> mappájába vagy USB gyökerébe, majd Beállítások → Debug Settings → Game → Package Installer</li>
+        <li>A mentéseidet nem érinti</li>
       </ul>
+      <div class="letoltes">
+        <h4>⬇ Letöltés</h4>
+        <a class="btn red" href="https://github.com/szaat80/mafia3-magyaritas-ps4">Mafia III magyarítás — GitHub</a>
+      </div>
+      <div class="gallery">
+        <figure><img src="kepek/fomenu.jpg" alt="Mafia III magyar főmenü"><figcaption>Magyar főmenü</figcaption></figure>
+        <figure><img src="kepek/terkep.jpg" alt="Mafia III magyar térkép"><figcaption>Magyar térkép</figcaption></figure>
+        <figure><img src="kepek/halallista.jpg" alt="Mafia III magyar halállista"><figcaption>Halállista magyarul</figcaption></figure>
+        <figure><img src="kepek/jatekmenet.jpg" alt="Mafia III játékmenet magyar felirattal"><figcaption>Játékmenet magyar felirattal</figcaption></figure>
+        <figure><img src="kepek/beallitasok.jpg" alt="Mafia III magyar beállítások"><figcaption>Beállítások magyarul</figcaption></figure>
+        <figure><img src="kepek/kontroller.jpg" alt="Mafia III magyar irányítás"><figcaption>Irányítás magyarul</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="img">
+      <img src="kepek/sniper-borito.jpg" alt="Sniper Elite 5 magyarítás borító">
+      <span class="hu">HU</span>
+      <span class="version">v1.0 · AFR + telepítő PKG</span>
+    </div>
+    <div class="body">
+      <h3>Sniper Elite 5</h3>
+      <p><strong>Kész — fent a GitHubon v1.0 kiadásban. A menü, a célkitűzések és a feliratok magyarul, a hang angol marad.</strong> A DLC-küldetések szövegei is benne vannak.</p>
+      <div class="tags"><span>CUSA16164</span><span>1.28 frissítés</span><span>AFR plugin</span><span>Egygombos telepítő</span></div>
+      <h4>Kétféle telepítés — válaszd a könnyebbet</h4>
+      <p><strong>1. Egygombos telepítő PKG (ajánlott):</strong> telepítsd fel a PKG-t a Package Installerrel, indítsd el a főképernyőről — magától bemásolja a magyarítást a helyére. Nem kell FTP, nem kell fájlokat másolgatni.</p>
+      <p><strong>2. AFR csomag kézzel:</strong> a GoldHEN AFR pluginja tölti be a magyar szövegfájlokat futás közben. A játék fájljaihoz nem nyúl, a mentésedet nem érinti, eltávolítani egy mappa törlésével lehet.</p>
+      <h4>Amire szükséged lesz</h4>
+      <ul>
+        <li>PS4 GoldHEN-nel</li>
+        <li>Sniper Elite 5 (CUSA16164), 1.28 frissítéssel</li>
+        <li>GoldHEN AFR plugin (<code>afr.prx</code>) bekapcsolva</li>
+      </ul>
+      <div class="letoltes">
+        <h4>⬇ Letöltés</h4>
+        <a class="btn red" href="https://github.com/szaat80/sniper-elite5-magyaritas-ps4/releases/tag/v1.0">Egygombos telepítő PKG + AFR csomag — GitHub</a>
+        <p class="note">A kiadásban mindkettő megvan: <code>Sniper-Elite-5-Magyaritas-Telepito-v2.pkg</code> és <code>Sniper-Elite-5-magyaritas-PS4-v1.0.zip</code>.</p>
+      </div>
+      <div class="gallery">
+        <figure><img src="kepek/sniper-inditas.jpg" alt="Sniper Elite 5 magyar indítóképernyő"><figcaption>Magyar indítóképernyő</figcaption></figure>
+        <figure><img src="kepek/sniper-ikon.jpg" alt="Sniper Elite 5 magyarítás ikon a PS4 főképernyőjén"><figcaption>MAGYARÍTÁS ikon a főképernyőn</figcaption></figure>
+        <figure><img src="kepek/sniper-borito.jpg" alt="Sniper Elite 5 magyarítás borító"><figcaption>Borító</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  </div>
+</section>
+
+<!-- ================= MŰSZAKOM ================= -->
+<section id="alkalmazasok" class="ful">
+  <div class="eyebrow">Alkalmazások · Android</div>
+  <h2>Alkalmazások</h2>
+  <p class="lead">A kész telefonos alkalmazásaim külön fülön. Ha lesz új app, az is ide kerül, saját kártyával.</p>
+  <h3 style="font-size:30px;margin:26px 0 6px">📱 Műszakom</h3>
+  <p class="lead">Kórházi műszakapp: lefotózod a havi beosztást, az app beolvassa és összesíti — ki mikor dolgozik, hány óra, mennyi a plusz vagy mínusz.</p>
+
+  <div class="appbox">
+    <div>
+      <h3 style="font-size:26px;margin:0 0 10px">Beosztás fotóról, összesítés egy koppintással</h3>
+      <p>A havi beosztás szinte sehol nincs Excelben kiadva — papíron van. Ezért készült a Műszakom: a beosztás fotójáról sorról sorra, cellánként olvassa be a műszakokat, a bizonytalan cellákat megjelöli kézi ellenőrzésre, jelet szabály alapján soha nem ír át.</p>
+      <ul>
+        <li>📷 Beolvasás fotóról, galériából vagy fájlból — a felismerés a telefonon történik</li>
+        <li>🗓️ DE / N / É / SZ / P / DEGY műszakkódok, havi összesítő</li>
+        <li>⏱️ Kötelező 160 órához plusz/mínusz számítás</li>
+        <li>👥 Kivel dolgozol, ki vált téged</li>
+        <li>🎨 6 skin, 12 elrendezés, kezdőképernyő-widget</li>
+        <li>🔔 Emlékeztető a következő műszakra, beépített súgó</li>
+      </ul>
+      <a class="btn red" href="https://github.com/szaat80/Muszakom">⬇ Műszakom letöltése — GitHub</a>
+      <p class="note">Androidra telepíthető APK. A Play Áruházas megjelenés előkészítés alatt: 7 nap ingyenes próba, utána egyszeri díj tervezett.</p>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <h4>Műszakom</h4>
+      <div class="sub">2027. január · példa</div>
+      <div class="shift de"><span>Hétfő</span><span>DE · 12 óra</span></div>
+      <div class="shift n"><span>Kedd</span><span>É · 12 óra</span></div>
+      <div class="shift"><span>Szerda</span><span>SZ · szabad</span></div>
+      <div class="shift de"><span>Csütörtök</span><span>N · 8 óra</span></div>
+      <div class="sum">
+        <div><b>13</b><span>műszak</span></div>
+        <div><b>156 óra</b><span>havi</span></div>
+        <div><b>−4 óra</b><span>160-hoz</span></div>
+      </div>
     </div>
   </div>
+</section>
 
-  <div class="kepek">
-    <figure><img src="kepek/muszakom-fooldal.png" alt="Műszakom főoldal mintaadatokkal"><figcaption>Főoldal</figcaption></figure>
-    <figure><img src="kepek/muszakom-beolvasas.png" alt="Beosztás beolvasása fotóról"><figcaption>Beolvasás fotóról</figcaption></figure>
-    <figure><img src="kepek/muszakom-osszesito.png" alt="Havi összesítő mintaadatokkal"><figcaption>Összesítő</figcaption></figure>
-    <figure><img src="kepek/muszakom-widget.png" alt="Widget a kezdőképernyőn"><figcaption>Widget</figcaption></figure>
-  </div>
-  <p class="verzio" style="text-align:center">Képernyőképek mintaadatokkal</p>
-
-  <div class="video">
-    <h3>Bemutató videó — így használd</h3>
-    <video controls preload="metadata" src="kepek/muszakom-bemutato.mp4"></video>
-  </div>
-
-  <div class="utmutato">
-    <h3>Telepítési útmutató képben</h3>
-    <img src="kepek/muszakom-telepitesi-utmutato.png" alt="Műszakom telepítési útmutató lépésenként">
+<!-- ================= KÍVÁNSÁGLISTA ================= -->
+<section id="kivansaglista" class="ful">
+  <div class="eyebrow">Szavazás</div>
+  <h2>Kívánságlista</h2>
+  <p class="lead">Mi legyen a következő magyarítás? Szavazz — a gombra kattintva GitHub-üzenet nyílik, csak küldd el, a szavazatokat ott számolom.</p>
+  <div class="panel">
+    <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Elden+Ring">Elden Ring</a>
+    <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Sniper+Elite+4">Sniper Elite 4</a>
+    <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Mafia%3A+Definitive+Edition">Mafia: Definitive Edition</a>
+    <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Hogwarts+Legacy">Hogwarts Legacy</a>
+    <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Far+Cry+6">Far Cry 6</a>
+    <p class="note">A szavazáshoz GitHub-fiók kell. A kívánság nem ígéret: csak azt tudom megcsinálni, ami technikailag megoldható és élesben bizonyítható.</p>
   </div>
 </section>
 
-<section class="wish" id="kivansag">
-  <h2>Kívánságlista — mi legyen a következő?</h2>
-  <p>Szavazz, melyik játék magyarítását szeretnéd legközelebb! A gombra kattintva GitHub-üzenet nyílik — csak küldd el, a szavazatokat ott számolom.</p>
-  <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Elden+Ring">Elden Ring</a>
-  <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Sniper+Elite+4">Sniper Elite 4</a>
-  <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Mafia%3A+Definitive+Edition">Mafia: Definitive Edition</a>
-  <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Hogwarts+Legacy">Hogwarts Legacy</a>
-  <a class="vote" href="https://github.com/szaat80/szaat80.github.io/issues/new?title=K%C3%ADv%C3%A1ns%C3%A1g%3A+Far+Cry+6">Far Cry 6</a>
-  <p class="note">A szavazáshoz GitHub-fiók kell. A kívánság nem ígéret: csak azt tudom megcsinálni, ami technikailag megoldható és élesben bizonyítható.</p>
-</section>
-
-<section class="links-box">
-  <h2 style="margin-top:0">Hol találod meg?</h2>
-  <ul>
-    <li>Mafia III magyarítás: <a href="https://github.com/szaat80/mafia3-magyaritas-ps4">github.com/szaat80/mafia3-magyaritas-ps4</a></li>
-    <li>Sniper Elite 5 magyarítás: <a href="https://github.com/szaat80/sniper-elite5-magyaritas-ps4">github.com/szaat80/sniper-elite5-magyaritas-ps4</a></li>
-    <li>Támogatás: <a href="https://ko-fi.com/N0L42DFFL4">ko-fi.com/N0L42DFFL4</a></li>
-  </ul>
-  <p style="color:#c4ceda">Elképzelhető, hogy a magyarítások a Magyarítások.hu oldalon is megjelennek <strong>Vigyori80</strong> néven, ha az adminok engedélyezik — őszinte e-mailt küldtem nekik, válasz még nincs.</p>
+<!-- ================= TÁMOGATÁS ================= -->
+<section id="tamogatas" class="ful">
+  <div class="eyebrow">Ko-fi</div>
+  <h2>Támogatás</h2>
+  <p class="lead">A magyarítások ingyenesek és azok is maradnak. Ha tetszik a munkám, egy kávéval segítheted a következő csomag elkészülését.</p>
+  <div class="panel">
+    <a class="btn kofi" href="https://ko-fi.com/N0L42DFFL4">☕ Támogatás Ko-fi-n</a>
+    <p style="margin-top:22px">Hol találsz meg még?</p>
+    <p>
+      🎮 Mafia III: <a style="color:#29abe0" href="https://github.com/szaat80/mafia3-magyaritas-ps4">github.com/szaat80/mafia3-magyaritas-ps4</a><br>
+      🎯 Sniper Elite 5: <a style="color:#29abe0" href="https://github.com/szaat80/sniper-elite5-magyaritas-ps4">github.com/szaat80/sniper-elite5-magyaritas-ps4</a><br>
+      📱 Műszakom: <a style="color:#29abe0" href="https://github.com/szaat80/Muszakom">github.com/szaat80/Muszakom</a><br>
+      🕹️ Gépi magyarítások közössége: <a style="color:#29abe0" href="https://gep.monster/">gep.monster</a> (Vigyori80)
+    </p>
+  </div>
 </section>
 
 <footer>
@@ -306,5 +381,28 @@ footer img{vertical-align:middle}
 </footer>
 
 </div>
+
+<script>
+// Mobil menü nyitása/zárása
+var hamburger=document.getElementById('hamburger'),menu=document.getElementById('menu');
+hamburger.addEventListener('click',function(){menu.classList.toggle('nyitva');});
+menu.addEventListener('click',function(e){if(e.target.tagName==='A')menu.classList.remove('nyitva');});
+// Fülváltás: egyszerre egy fül látszik, a címben lévő #... dönti el, melyik
+var fulek=['fooldal','magyaritasok','alkalmazasok','kivansaglista','tamogatas'];
+function fulValt(){
+  var cel=(location.hash||'#fooldal').slice(1);
+  if(cel==='muszakom')cel='alkalmazasok'; // régi link
+  if(fulek.indexOf(cel)<0)cel='fooldal';
+  fulek.forEach(function(id){
+    document.getElementById(id).classList.toggle('aktiv-ful',id===cel);
+  });
+  menu.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.classList.toggle('aktiv',a.getAttribute('href')==='#'+cel&&!a.classList.contains('tamogatas'));
+  });
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',fulValt);
+fulValt();
+</script>
 </body>
 </html>
