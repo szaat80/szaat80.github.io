@@ -91,6 +91,7 @@ footer img{vertical-align:middle}
   <div class="links">
     <a href="#bemutatkozas">Bemutatkozás</a>
     <a href="#magyaritasok">Magyarítások</a>
+    <a href="#muszakom">Műszakom</a>
     <a href="#kivansag">Kívánságlista</a>
     <a href="https://ko-fi.com/N0L42DFFL4">Ko-fi</a>
   </div>
@@ -186,6 +187,96 @@ footer img{vertical-align:middle}
   </div>
 </article>
 
+</section>
+
+<style>
+.muszakom{margin:34px 0;background:linear-gradient(180deg,#101c26,#0d1219);border:1px solid #2dd4bf33;border-radius:24px;padding:34px;box-shadow:0 20px 55px #0008}
+.muszakom .fej{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.muszakom .ikon{width:96px;height:96px;border-radius:22px}
+.muszakom h2{margin:0;font-size:44px;line-height:1.05}
+.muszakom .alcim{color:#99f6e4;font-size:21px;margin:6px 0 0}
+.muszakom p{color:#c4ceda;font-size:18px;max-width:760px}
+.muszakom .letoltes{display:inline-block;background:#0d9488;color:#fff;font-size:24px;font-weight:900;padding:20px 36px;border-radius:16px;margin:14px 0 6px;box-shadow:0 12px 30px #0d948855}
+.muszakom .letoltes:hover{background:#14b8a6}
+.muszakom .verzio{color:#93a2b3;font-size:16px;margin:8px 0 0}
+.muszakom .oszlopok{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px}
+.muszakom h3{font-size:26px;margin:0 0 12px;color:#f3f5f7}
+.muszakom ol,.muszakom ul{color:#c4ceda;font-size:18px;padding-left:26px;margin:0}
+.muszakom li{margin:10px 0}
+.muszakom .funkciok{list-style:none;padding-left:0}
+.muszakom .funkciok li:before{content:"✓ ";color:#2dd4bf;font-weight:900}
+.muszakom .kepek{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:28px}
+.muszakom .kepek figure{margin:0}
+.muszakom .kepek img{width:100%;border-radius:14px;border:1px solid #ffffff1c;display:block}
+.muszakom .kepek figcaption{color:#93a2b3;text-align:center;font-size:.9em;margin-top:6px}
+.muszakom .video{margin-top:28px;text-align:center}
+.muszakom .video video{width:100%;max-width:400px;border-radius:18px;border:1px solid #ffffff1c}
+.muszakom .utmutato{margin-top:28px;text-align:center}
+.muszakom .utmutato img{width:100%;max-width:520px;border-radius:18px;border:1px solid #ffffff1c}
+@media(max-width:800px){
+  .muszakom{padding:22px}
+  .muszakom h2{font-size:34px}
+  .muszakom .oszlopok{grid-template-columns:1fr}
+  .muszakom .letoltes{display:block;text-align:center;font-size:22px}
+}
+</style>
+
+<section class="muszakom" id="muszakom">
+  <div class="fej">
+    <img class="ikon" src="kepek/muszakom-ikon.png" alt="Műszakom ikon">
+    <div>
+      <h2>Műszakom</h2>
+      <p class="alcim">Kórházi műszakbeosztás telefonon</p>
+    </div>
+  </div>
+
+  <p>Fotózd le a papír beosztást — a program felismeri, és megmutatja:
+     kivel leszel egy műszakban, kit váltasz le, ki vált le téged,
+     hány műszakod és mennyi plusz/mínusz órád van.</p>
+
+  <a class="letoltes" href="https://github.com/szaat80/Muszakom/releases/download/v4.6/Muszakom46.apk">⬇ Letöltés Androidra</a>
+  <p class="verzio">v4.6 · ingyenes · reklám nélkül · az adat a telefonodon marad</p>
+
+  <div class="oszlopok">
+    <div>
+      <h3>Telepítés 4 lépésben</h3>
+      <ol>
+        <li>Koppints a <b>Letöltés Androidra</b> gombra</li>
+        <li>Telepítéskor egyszer engedélyezd az „ismeretlen forrásból” telepítést</li>
+        <li>Nyisd meg a programot, a <b>Beolvasás</b> fülön fotózd le a beosztást közelről, egyenesen, jó fényben</li>
+        <li>Írd be a saját neved, nézd át a sárga cellákat, és mentsd el</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Mit mutat a program?</h3>
+      <ul class="funkciok">
+        <li>Kivel leszel egy műszakban</li>
+        <li>Kit váltasz le, és ki vált le téged</li>
+        <li>Havi műszakszám és plusz/mínusz óra</li>
+        <li>Widget a kezdőképernyőre</li>
+        <li>Emlékeztető műszak előtt</li>
+        <li>Csere, szabadság, betegnap kézzel beírható</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="kepek">
+    <figure><img src="kepek/muszakom-fooldal.png" alt="Műszakom főoldal mintaadatokkal"><figcaption>Főoldal</figcaption></figure>
+    <figure><img src="kepek/muszakom-beolvasas.png" alt="Beosztás beolvasása fotóról"><figcaption>Beolvasás fotóról</figcaption></figure>
+    <figure><img src="kepek/muszakom-osszesito.png" alt="Havi összesítő mintaadatokkal"><figcaption>Összesítő</figcaption></figure>
+    <figure><img src="kepek/muszakom-widget.png" alt="Widget a kezdőképernyőn"><figcaption>Widget</figcaption></figure>
+  </div>
+  <p class="verzio" style="text-align:center">Képernyőképek mintaadatokkal</p>
+
+  <div class="video">
+    <h3>Bemutató videó — így használd</h3>
+    <video controls preload="metadata" src="kepek/muszakom-bemutato.mp4"></video>
+  </div>
+
+  <div class="utmutato">
+    <h3>Telepítési útmutató képben</h3>
+    <img src="kepek/muszakom-telepitesi-utmutato.png" alt="Műszakom telepítési útmutató lépésenként">
+  </div>
 </section>
 
 <section class="wish" id="kivansag">
